@@ -9,6 +9,7 @@ public class WelcomeController {
 
     private final PageCounter pageCounter;
 
+
     public WelcomeController(PageCounter pageCounter) {
         this.pageCounter = pageCounter;
     }
