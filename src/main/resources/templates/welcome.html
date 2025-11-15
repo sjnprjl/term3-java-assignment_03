@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+  <head>
+    <title>Welcome</title>
+    <style th:inline="text">
+      body {
+        background: #414141ff;
+        color: white;
+        text-align: center;
+      }
+      strong {
+        border: 1px solid #58fc58;
+        padding: 0 0.4rem;
+        border-radius: 2px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Welcome to my website!</h1>
+    <p>You are visitor number: <strong th:text="${count}"></strong></p>
+  </body>
+</html>
